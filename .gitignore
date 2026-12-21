@@ -1,0 +1,8 @@
+# Compiled Java files
+*.class
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
